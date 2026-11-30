@@ -1,4 +1,4 @@
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 1 - 11/29/2026 17:15:58
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 1 - 11/29/2026 17:54:4
 
 
        1/       0 :                     ;  =========================================================================
@@ -61,7 +61,7 @@
 (1)    4/       0 :                     ; ---------------------------------------------------------------------------
 (1)    5/       0 :                     
 (1)    6/       0 :                     	padding off	; we don't want AS padding out dc.b instructions
- AS V1.42 Beta [Bld 313] - Source File sonic.asm(MacroSetup.asm) - Page 2 - 11/29/2026 17:15:58
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm(MacroSetup.asm) - Page 2 - 11/29/2026 17:54:4
 
 
 (1)    7/       0 :                     	listing purecode	; Want listing file, but only the final code in expanded macros
@@ -125589,7 +125589,7 @@
     5282/   7F500 :                     EndOfRom:
     5283/   7F500 :                     
     5284/   7F500 :                     		END
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 3 - 11/29/2026 17:15:59
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 3 - 11/29/2026 17:54:5
 
 
   Symbol Table (* = unused):
@@ -132501,7 +132501,7 @@
  SndCE_Ring_Left_Speaker_FM4 :                                        78AF2 C |
 *SMPS_RAM.v_sfx_fm3_track.StackPointer :                                22D - |
  Nem_SbzDoor1 :               35566 C |  BSYZ_FaceMain_Index :        19CF4 C |
- Nem_SbzDoor2 :               3560E C | *TIME :                  "17:15:52" - |
+ Nem_SbzDoor2 :               3560E C | *TIME :                   "17:54:0" - |
  SonicSS_ChkItems_SolidActionBlock.decrement_r :                      1C654 C |
 *SMPS_RAM.v_sfx_psg3_track.GoSubStack :                                 340 - |
  Smab_Main :                  102EE C |
@@ -134228,7 +134228,7 @@
   12448 symbols
    1577 unused symbols
 
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 4 - 11/29/2026 17:15:59
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 4 - 11/29/2026 17:54:5
 
 
   Defined Macros:
@@ -134313,7 +134313,7 @@ zPCMMetadata                          | zonewarning
 
     152 macros
 
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 5 - 11/29/2026 17:15:59
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 5 - 11/29/2026 17:54:5
 
 
   Defined Structures/Unions:
@@ -134924,7 +134924,7 @@ SMPS_Track
  24          LoopCounters
  30          GoSubStack
 2 structures
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 6 - 11/29/2026 17:15:59
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 6 - 11/29/2026 17:54:5
 
 
   Defined Functions:
@@ -134945,7 +134945,7 @@ max                                   | min
 roundFloatToInteger                   | chkop                                
 notZ80                                |
 
- AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 7 - 11/29/2026 17:15:59
+ AS V1.42 Beta [Bld 313] - Source File sonic.asm - Page 7 - 11/29/2026 17:54:5
 
 
   Code Pages:
@@ -134955,7 +134955,7 @@ STANDARD (0 changed characters)
 
 1 code page
 
-6.99 seconds assembly time
+4.47 seconds assembly time
 
   72556 lines source file
  215366 lines incl. macro expansions
